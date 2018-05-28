@@ -1,1 +1,1 @@
-Initial Wiki Page
+Here is a [link to the Slack Channel](https://diagram2018codesprint.slack.com/messages/CAQHTN9BK).
